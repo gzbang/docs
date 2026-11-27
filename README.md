@@ -54,8 +54,8 @@ Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/sett
 ### Resources
 - [Mintlify documentation](https://mintlify.com/docs)
 
-[!NOTE]
-请带i哦
+>[!NOTE]
+>请带i哦
 
-[!TIP]
-sds
+>[!TIP]
+>sds
